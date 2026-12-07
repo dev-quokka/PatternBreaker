@@ -11,7 +11,7 @@ AI 개발 도구를 활용해 제작한 Unreal Engine 5 기반
 ## 1. 프로젝트 개요
 
 - 개발 형태: 개인 프로젝트
-- 개발 기간: 2026.11 (기획 3일, 개발 7일)
+- 개발 기간: 2026.11.12 ~ 2026.11.17 (기획 1일, 개발 7일)
 - 클라이언트: Unreal Engine 5.8.4, C++, Blueprint / UMG
 - 서버: C++17, Drogon REST API, JWT
 - DB: MySQL
